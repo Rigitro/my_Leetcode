@@ -33,6 +33,7 @@
 | [2614-prime-in-diagonal](https://github.com/Rigitro/my_Leetcode/tree/master/2614-prime-in-diagonal) |
 | [2748-number-of-beautiful-pairs](https://github.com/Rigitro/my_Leetcode/tree/master/2748-number-of-beautiful-pairs) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Rigitro/my_Leetcode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3731-find-missing-elements](https://github.com/Rigitro/my_Leetcode/tree/master/3731-find-missing-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -40,6 +41,7 @@
 | [2352-equal-row-and-column-pairs](https://github.com/Rigitro/my_Leetcode/tree/master/2352-equal-row-and-column-pairs) |
 | [2748-number-of-beautiful-pairs](https://github.com/Rigitro/my_Leetcode/tree/master/2748-number-of-beautiful-pairs) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Rigitro/my_Leetcode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3731-find-missing-elements](https://github.com/Rigitro/my_Leetcode/tree/master/3731-find-missing-elements) |
 ## Math
 |  |
 | ------- |
@@ -134,6 +136,7 @@
 |  |
 | ------- |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Rigitro/my_Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
+| [3731-find-missing-elements](https://github.com/Rigitro/my_Leetcode/tree/master/3731-find-missing-elements) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
