@@ -8,6 +8,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rigitro/my_Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0048-rotate-image](https://github.com/Rigitro/my_Leetcode/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/Rigitro/my_Leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0075-sort-colors](https://github.com/Rigitro/my_Leetcode/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Rigitro/my_Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Rigitro/my_Leetcode/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/Rigitro/my_Leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -136,6 +137,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Rigitro/my_Leetcode/tree/master/0075-sort-colors) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Rigitro/my_Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [3731-find-missing-elements](https://github.com/Rigitro/my_Leetcode/tree/master/3731-find-missing-elements) |
 ## Heap (Priority Queue)
@@ -163,6 +165,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rigitro/my_Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/Rigitro/my_Leetcode/tree/master/0075-sort-colors) |
 | [0287-find-the-duplicate-number](https://github.com/Rigitro/my_Leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search
 |  |
@@ -181,4 +184,12 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Rigitro/my_Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Rigitro/my_Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Rigitro/my_Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
