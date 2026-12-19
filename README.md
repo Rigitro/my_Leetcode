@@ -11,6 +11,7 @@
 | [0075-sort-colors](https://github.com/Rigitro/my_Leetcode/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Rigitro/my_Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Rigitro/my_Leetcode/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/Rigitro/my_Leetcode/tree/master/0169-majority-element) |
 | [0287-find-the-duplicate-number](https://github.com/Rigitro/my_Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/Rigitro/my_Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0566-reshape-the-matrix](https://github.com/Rigitro/my_Leetcode/tree/master/0566-reshape-the-matrix) |
@@ -40,6 +41,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Rigitro/my_Leetcode/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/Rigitro/my_Leetcode/tree/master/0169-majority-element) |
 | [2352-equal-row-and-column-pairs](https://github.com/Rigitro/my_Leetcode/tree/master/2352-equal-row-and-column-pairs) |
 | [2748-number-of-beautiful-pairs](https://github.com/Rigitro/my_Leetcode/tree/master/2748-number-of-beautiful-pairs) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Rigitro/my_Leetcode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
@@ -122,6 +124,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Rigitro/my_Leetcode/tree/master/0169-majority-element) |
 | [2748-number-of-beautiful-pairs](https://github.com/Rigitro/my_Leetcode/tree/master/2748-number-of-beautiful-pairs) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Rigitro/my_Leetcode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Geometry
@@ -138,6 +141,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Rigitro/my_Leetcode/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/Rigitro/my_Leetcode/tree/master/0169-majority-element) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Rigitro/my_Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [3731-find-missing-elements](https://github.com/Rigitro/my_Leetcode/tree/master/3731-find-missing-elements) |
 ## Heap (Priority Queue)
@@ -192,4 +196,12 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Rigitro/my_Leetcode/tree/master/0075-sort-colors) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Rigitro/my_Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Rigitro/my_Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
